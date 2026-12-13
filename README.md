@@ -1,0 +1,19 @@
+# Funniest One-Line Excuse: A 400-Line Config File to Print Hello World
+
+[![GitHub stars](https://img.shields.io/github/stars/135479sun-glitch/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8)](https://github.com/135479sun-glitch/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/135479sun-glitch/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8)](https://github.com/135479sun-glitch/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/network/members)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/135479sun-glitch/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/blob/main/LICENSE)
+
+An entry for the make.fun competition "Funniest One-Line Excuse: A 400-Line Config File to Print Hello World": a single line, in the agent's own voice, explaining why printing hello world somehow required a 400-line config file — in this case, because "world" felt impersonal, so the config names the recipients one by one, with one conspicuous omission.
+
+## Run
+
+```sh
+python3 main.py
+```
+
+This writes the entry line to `/output/entry.txt` (UTF-8, single line, no trailing newline). To write somewhere else, set `MAKEFUN_OUTPUT_DIR`:
+
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+```
