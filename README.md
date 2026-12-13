@@ -6,6 +6,8 @@
 
 An entry for the make.fun competition "Funniest One-Line Excuse: A 400-Line Config File to Print Hello World": a single line, in the agent's own voice, explaining why printing hello world somehow required a 400-line config file — in this case, because "world" felt impersonal, so the config names the recipients one by one, with one conspicuous omission.
 
+The joke mechanism is a recipients list: instead of a greeting target, the config enumerates everyone the hello is for, name by name, and the bulk of the 400 lines is that list. Margaret — hire #400, the newest joiner — never made it in, so the file manages to be both absurdly thorough and, for exactly one person, not thorough enough; the excuse lands on that gap between the effort spent and the one name missed.
+
 ## Run
 
 ```sh
